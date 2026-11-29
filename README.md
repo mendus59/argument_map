@@ -1,7 +1,7 @@
 # Parrhesia
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Parrhesia: lay out debates as shared argument maps and debate more constructively.
@@ -42,7 +42,7 @@ Importing debates is admin-only. To make an account the admin, sign in once, cop
 
 ### Deploy
 
-The app deploys to GitHub Pages at https://mendus59.github.io/argument_map/ on every push to `main` (`.github/workflows/pages.yml`). One-time setup: in the repo's Settings → Pages, set Source to "GitHub Actions", and in Firebase console → Authentication → Settings → Authorized domains, add `mendus59.github.io`. Security rules still deploy separately (below, or by pasting into the console).
+The app deploys to GitHub Pages at https://patmendus.com/argument_map/ on every push to `main` (`.github/workflows/pages.yml`). One-time setup: in the repo's Settings → Pages, set Source to "GitHub Actions", and in Firebase console → Authentication → Settings → Authorized domains, add `patmendus.com`. Security rules still deploy separately (below, or by pasting into the console).
 
 Firebase Hosting also works:
 
